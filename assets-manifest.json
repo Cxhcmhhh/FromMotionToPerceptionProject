@@ -1,0 +1,108 @@
+{
+  "videos": [
+    {
+      "file": "static/videos/jumping-jacks-baseline.mp4",
+      "source": "MultimediaSupp/video/jumping jacks/baseline.mp4",
+      "sha256": "48083521279b7bf4381e1b1f7ec54419245913fdbbd42455ff7dbe7bc972854c"
+    },
+    {
+      "file": "static/videos/jumping-jacks-our.mp4",
+      "source": "MultimediaSupp/video/jumping jacks/our.mp4",
+      "sha256": "e9697455e9e15267e851d2e2dd0d442a8cf58dca380331eab9b1c7ec089ca9b5"
+    },
+    {
+      "file": "static/videos/backward-baseline.mp4",
+      "source": "MultimediaSupp/video/backward/baseline.mp4",
+      "sha256": "09d4965d49e111b388fdb114c18a9c5ad07e98af866714ba1a509c2dc7c32bf3"
+    },
+    {
+      "file": "static/videos/backward-our.mp4",
+      "source": "MultimediaSupp/video/backward/our.mp4",
+      "sha256": "640cab695dd7d7b1fa1734d01b8a3e0d56b9e519dbf61a48bd03618ab8a7333e"
+    },
+    {
+      "file": "static/videos/backward-rft.mp4",
+      "source": "MultimediaSupp/video/backward/rft.mp4",
+      "sha256": "7f2f04e243b2f7f391c809f37c0c1f1eafd8f0d5a50a6c4bc507eacea0ec4933"
+    },
+    {
+      "file": "static/videos/walkpick-baseline.mp4",
+      "source": "MultimediaSupp/video/walkpick/baseline.mp4",
+      "sha256": "f98a528fef11ebcafc35f99d3eebfc843353a965db1b303a4a44fbf702f2b107"
+    },
+    {
+      "file": "static/videos/walkpick-our.mp4",
+      "source": "MultimediaSupp/video/walkpick/our.mp4",
+      "sha256": "ab7fa699d6082ea92a4d2a28c4dd2e4e7e3f6bfa2b67df7bcde36a0928af6aa3"
+    },
+    {
+      "file": "static/videos/walkpick-rft.mp4",
+      "source": "MultimediaSupp/video/walkpick/rft.mp4",
+      "sha256": "baada39f7a3c2d088f83a162b5accffc8a0bcf210ec88a0d2b6fc686cda5552a"
+    },
+    {
+      "file": "static/videos/stride-baseline.mp4",
+      "source": "MultimediaSupp/video/stride/baseline.mp4",
+      "sha256": "26a0bad20351b4a012931053095fb52be9928d33cc94ad69245983698ce26096"
+    },
+    {
+      "file": "static/videos/stride-our.mp4",
+      "source": "MultimediaSupp/video/stride/our.mp4",
+      "sha256": "ab28a741e7aa01d929e4fb543e7024d31cd8d47e776df3264d3233e351133555"
+    },
+    {
+      "file": "static/videos/stride-rft.mp4",
+      "source": "MultimediaSupp/video/stride/rft.mp4",
+      "sha256": "a98b60573c14e5af5a733ce633bc0a335bf3ad186429b2d7e0a8347c0213b5a1"
+    },
+    {
+      "file": "static/videos/jump-baseline.mp4",
+      "source": "MultimediaSupp/video/jump/baseline.mp4",
+      "sha256": "cd46f28c476f03fbe06383b8b3435aa79a3518d8c5d5ce15302fec758df95525"
+    },
+    {
+      "file": "static/videos/jump-our.mp4",
+      "source": "MultimediaSupp/video/jump/our.mp4",
+      "sha256": "cceac8c5400ed28d62a63b07d64fd2760a5342fe7ed8d0cbdef90137ef368807"
+    },
+    {
+      "file": "static/videos/boxing-baseline.mp4",
+      "source": "MultimediaSupp/video/boxing/baseline.mp4",
+      "sha256": "192027e19d75d8add85152651b27984bc9cc107ff8f94f8923c4b2dbff17ab6e"
+    },
+    {
+      "file": "static/videos/boxing-our.mp4",
+      "source": "MultimediaSupp/video/boxing/our.mp4",
+      "sha256": "2e5ffdeeb2bb3a2bb4432f6a68db74207b07a1209febafa963abe5333d4bd63a"
+    },
+    {
+      "file": "static/videos/crouch-walks-baseline.mp4",
+      "source": "MultimediaSupp/video/crouch-walks/baseline.mp4",
+      "sha256": "ed97443a79183e3f04c10d8d7699af3fcfdd13876537fd0aa3278cbc4f4a0732"
+    },
+    {
+      "file": "static/videos/crouch-walks-our.mp4",
+      "source": "MultimediaSupp/video/crouch-walks/our.mp4",
+      "sha256": "2984ed5700358ab2ae1c6ee207808a940066fa584aade977e5c270e16be253ca"
+    }
+  ],
+  "figures": [
+    {
+      "file": "static/images/teaser.png",
+      "source": "teaser.pdf",
+      "note": "Rendered at 2x"
+    },
+    {
+      "file": "static/images/method.png",
+      "source": "RL_submission.pdf",
+      "page": 4,
+      "note": "Cropped final framework, rendered at 4x"
+    }
+  ],
+  "notes": "Posters extracted at 1 second from the corresponding source videos. PDF files copied unchanged.",
+  "favicon": {
+    "file": "static/images/favicon.ico",
+    "source": "https://github.com/Cxhcmhhh/AtomicDanceProject/blob/main/static/images/favicon.ico",
+    "git_blob_sha": "34a02b916a578b70ad14cacb27683c3dc29d3d1c"
+  }
+}
